@@ -1,5 +1,7 @@
 # AI HOT 日报 → 飞书推送
 
+[简体中文](README.md) | [English](README.en.md)
+
 每天北京时间 09:00 自动推送 [AI HOT](https://aihot.news) 日报到飞书群。周一额外推送近三日动态汇总。
 
 数据覆盖：模型发布、产品更新、行业动态、论文研究、技巧观点。
