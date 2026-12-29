@@ -1,175 +1,11 @@
 {
- "https://juejin.cn/post/7720244161286897679": {
-  "first": "2026-12-19",
-  "last": "2026-12-21"
- },
- "https://juejin.cn/post/7720318537223340032": {
-  "first": "2026-12-20",
-  "last": "2026-12-21"
- },
  "https://juejin.cn/post/7720563847578861606": {
   "first": "2026-12-20",
   "last": "2026-12-22"
  },
- "https://juejin.cn/post/7720206324656357410": {
-  "first": "2026-12-20",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2117949977167259077": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2118034802062521789": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2082119602633552920": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2116793710335878443": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2116066045672870236": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2117529705838658945": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2118257803668218506": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2117300186967978693": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2118277468314531009": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.zhihu.com/question/2113721403015029311": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://x.com/gdb/status/2134862377690743031": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://rdi.berkeley.edu/blog/cyberbingym-php2shell": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://x.com/rohanpaul_ai/status/2134529067810795788": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266256": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266151": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266173": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266229": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266150": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266158": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266069": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266141": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.v2ex.com/t/1266111": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
  "https://juejin.cn/post/7720915913462366218": {
   "first": "2026-12-21",
   "last": "2026-12-22"
- },
- "https://juejin.cn/post/7720444547286056975": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://juejin.cn/post/7720539858326650890": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://juejin.cn/post/7720893394038374441": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://juejin.cn/post/7720476973432733736": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://juejin.cn/post/7720212588693372979": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://verne.sh/goodbye-anthropic/": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://danclark.org/blog/anthropic-verified-ai-guardrails": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://paul.koeck.dev/writeups/gemini-chat-titles": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://news.ycombinator.com/item?id=50977627": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://paperpile.com/blog/rise-and-fall-hallucinations/": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
- },
- "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor": {
-  "first": "2026-12-21",
-  "last": "2026-12-21"
  },
  "https://www.zhihu.com/question/2118478785238648681": {
   "first": "2026-12-22",
@@ -1145,11 +981,11 @@
  },
  "https://juejin.cn/post/7723798138158809097": {
   "first": "2026-12-28",
-  "last": "2026-12-28"
+  "last": "2026-12-29"
  },
  "https://juejin.cn/post/7723487755476549672": {
   "first": "2026-12-28",
-  "last": "2026-12-28"
+  "last": "2026-12-29"
  },
  "https://juejin.cn/post/7723143070866243611": {
   "first": "2026-12-28",
@@ -1161,7 +997,7 @@
  },
  "https://juejin.cn/post/7723573279244894208": {
   "first": "2026-12-28",
-  "last": "2026-12-28"
+  "last": "2026-12-29"
  },
  "https://juejin.cn/post/7722879658157211690": {
   "first": "2026-12-28",
@@ -1177,7 +1013,7 @@
  },
  "https://juejin.cn/post/7723550381817561088": {
   "first": "2026-12-28",
-  "last": "2026-12-28"
+  "last": "2026-12-29"
  },
  "https://juejin.cn/post/7723151542144696355": {
   "first": "2026-12-28",
@@ -1222,5 +1058,181 @@
  "http://chunkofcoal.com/posts/gpu-json/": {
   "first": "2026-12-28",
   "last": "2026-12-28"
+ },
+ "https://www.zhihu.com/question/2120593582776239276": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2120557990348592710": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2120926158866879177": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2121171585008789415": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2120904139660195776": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2120922892573660117": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2120940534344840033": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2120299048884293645": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/56814700": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.zhihu.com/question/2121252376862651986": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.ithome.com/1/049/101.htm": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.ithome.com/1/048/825.htm": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://x.com/Waymo/status/2137665269296406834": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://x.com/gdb/status/2137635018843603293": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://x.com/SandAI_HQ/status/2137579376325886436": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://x.com/elonmusk/status/2137530157770404248": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268362": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268246": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268398": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268408": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268360": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268403": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268435": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268337": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268254": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.v2ex.com/t/1268349": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://juejin.cn/post/7723986923181899802": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://juejin.cn/post/7724197178704986154": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://juejin.cn/post/7723569355498176538": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://juejin.cn/post/7723619048782020650": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://juejin.cn/post/7723180993548812324": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://juejin.cn/post/7723550381817610240": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://openuncensored.com": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://github.com/fournarin/claymation": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.yanirnulman.com/humane": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://publicdomainreview.org/features/entering-the-public-domain/2027/": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://yespress.io/netbsd": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
+ },
+ "https://lava.security/blog/ansible-galaxy-compromise": {
+  "first": "2026-12-29",
+  "last": "2026-12-29"
  }
 }
